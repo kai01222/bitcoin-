@@ -4,12 +4,15 @@
 
 ```
 程式專題2/
-├── ✅ bitcoin.py                 [主程式 - 已優化版本]
-├── 📄 bitcoin2.py                [備份 - 原始版本]
-├── 📄 bitcoin_optimized.py       [完整版本備份]
-├── 📚 IMPROVEMENTS.md            [改進詳細說明]
-├── 📚 CODE_COMPARISON.md         [代碼對比分析]
-└── 📚 README.md                  [本文檔]
+├── ✅ app.py                      [Streamlit 主程式（模組化）]
+├── ✅ data.py                     [資料抓取與快取]
+├── ✅ core.py                     [策略邏輯與參數搜尋]
+├── ✅ bitcoin2.py                 [原始備份程式]
+├── 📄 GITHUB_COPILOT_PRESENTATION.md
+├── 📄 GITHUB_COPILOT_WORKFLOW.md
+├── 📄 FINAL_PROJECT_SUMMARY.md
+├── 📄 README.md
+└── 📄 requirements.txt
 ```
 
 ---
@@ -70,10 +73,11 @@ return total + np.sum(profits)
 pip install streamlit pandas numpy requests matplotlib
 ```
 
-### 運行程式
+### 運行程式 (模組化)
 ```bash
 cd "c:\Users\Liyuankai\Desktop\程式專題2"
-streamlit run bitcoin.py
+pip install -r requirements.txt
+streamlit run app.py
 ```
 
 ### 使用流程
